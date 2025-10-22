@@ -1,0 +1,28 @@
+[project]
+name = "qwenillustrious"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.10.1",
+    "diffusers",
+    "huggingface-hub>=0.35.3",
+    "lion-pytorch>=0.2.3",
+    "peft>=0.17.1",
+    "protobuf>=6.32.1",
+    "sentence-transformers",
+    "sentencepiece>=0.2.1",
+    "torch>=2.8.0",
+    "torchaudio>=2.8.0",
+    "torchvision>=0.23.0",
+    "tqdm>=4.67.1",
+    "transformers",
+    "wandb>=0.22.2",
+]
+
+[tool.uv.sources]
+diffusers = { path = "diffusers", editable = true }
+sentence-transformers = { path = "sentence-transformers", editable = true }
+transformers = { path = "transformers", editable = true }
+

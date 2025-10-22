@@ -1,0 +1,26 @@
+{
+  "models": {
+    "qwen_vl_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "illustrious_model": "models/waiNSFWIllustrious_v140.safetensors"
+  },
+  "paths": {
+    "illustrious_generated_dir": "/home/ubuntu/lyl/QwenIllustrious/illustrious_generated",
+    "metadata_dir": "/home/ubuntu/lyl/QwenIllustrious/illustrious_generated/metadata",
+    "candidates_dir": "/home/ubuntu/lyl/QwenIllustrious/illustrious_generated/candidates",
+    "improved_dir": "/home/ubuntu/lyl/QwenIllustrious/illustrious_generated/improved"
+  },
+  "optimization_settings": {
+    "batch_size": 30,
+    "num_candidates_per_image": 5,
+    "quality_threshold": 7,
+    "improvement_threshold": 1,
+    "max_images_to_process": null
+  },
+  "generation_parameters": {
+    "width": 1024,
+    "height": 512,
+    "num_inference_steps": 35,
+    "guidance_scale": 7.5
+  },
+  "assessment_prompt": "请仔细分析这张动漫风格图像的质量，特别关注以下方面：\n\n1. 角色脸部质量（重点评估）：\n   - 脸部细节是否清晰\n   - 眼睛是否对称且细节丰富\n   - 鼻子和嘴巴的比例是否正确\n   - 脸部轮廓是否自然\n   - 是否有模糊、扭曲或不自然的地方\n\n2. 整体图像质量：\n   - 线条清晰度\n   - 色彩饱和度和对比度\n   - 构图和比例\n   - 细节丰富程度\n\n3. 技术问题：\n   - 是否有伪影或噪点\n   - 是否有明显的生成错误\n   - 分辨率是否足够\n\n请给出总体质量评分（1-10分，10分最高），并说明具体问题。如果脸部质量有问题或总分低于7分，建议重新生成。\n\n请按以下格式回答：\n评分：X/10\n脸部质量：[好/一般/差]\n主要问题：[具体描述问题]\n是否需要重新生成：[是/否]"
+}

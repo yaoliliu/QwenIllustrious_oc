@@ -1,0 +1,13 @@
+/models/
+
+/download.py
+
+/illustrious_generated/
+
+.venv/
+
+/qwen_illustrious_output/
+
+/wandb/
+
+*.png
